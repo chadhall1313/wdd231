@@ -35,3 +35,13 @@
     }
 
 }
+
+@media screen and (min-width: 800px) {
+
+    .cta {
+        margin-top: 4rem;
+        display: inline-block;
+        font-size: clamp(1rem, 2.5vw, 1.5rem);
+        padding: clamp(0.75rem, 1.5vw, 1.25rem) clamp(1.5rem, 3vw, 2.5rem);
+    }
+}

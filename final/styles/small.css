@@ -129,6 +129,32 @@ nav li {
     border: 2px solid var(--cerulean);
     border-radius: 1rem;
     white-space: nowrap;
+    display: inline-block;
+}
+
+@keyframes upAndDown {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes colorChange {
+    0%, 100% {
+        background-color: var(--lobster-pink);
+    }
+
+    50% {
+        background-color: var(--sunflower-gold);
+    }
+}
+
+.cta a:hover {
+    animation: upAndDown 1s ease-in-out infinite, colorChange 2s ease-in-out infinite;
 }
 
 .principles {
@@ -136,6 +162,11 @@ nav li {
     grid-template-columns: 1fr;
     text-align: center;
     padding: 1rem;
+}
+
+.principles p {
+    padding: .5rem;
+    padding-bottom: 2rem;
 }
 
 
