@@ -169,6 +169,58 @@ nav li {
     padding-bottom: 2rem;
 }
 
+.filter {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.filter button {
+    background-color: var(--cerulean);
+    color: var(--white);
+    padding: .8rem;
+    font-size: larger;
+    font-weight: 700;
+    border: 2px solid var(--lobster-pink);
+    border-radius: 1rem;
+    margin: .5rem;
+    cursor: pointer;
+}
+
+.filter button:hover {
+    animation: upAndDown 1s ease-in-out infinite;
+}
+
+.passages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem;
+}
+
+.reference {
+    cursor: pointer;
+    padding: 1rem;
+    background-color: var(--lobster-pink);
+    transition: background-color .25s ease-in-out, transform .25s ease-in-out, color .25s ease-in-out;
+    color: var(--white);
+    border-radius: 1rem;
+    font-weight: 700;
+    font-size: larger;
+    border: 2px solid var(--purple);
+}
+
+.reference:hover {
+    background-color: var(--sunflower-gold);
+    transform: scale(1.02);
+    color: black;
+}
+
+
+
+
+
+
 
 
 

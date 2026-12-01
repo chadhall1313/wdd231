@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Chad Hall">
+    <meta name="description"
+        content="Memorize and see flashcards for all of the doctrinal mastery key passages.">
+    <meta property="og:title" content="Memorize - Doctrinal Masters">
+    <meta property="og:description" content="Memorize all your favorite Doctrinal Mastery scriptures.">
+    <meta property="og:image" content="https://chadhall1313.github.io/wdd231/final/images/dm.jpg">
+    <meta property="og:url" content="https://chadhall1313.github.io/wdd231/final/memorize.html">
+    <title>Memorize - Doctrinal Masters</title>
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caudex:wght@400;700&display=swap" rel="stylesheet">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/memorize.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img class="icon" src="images/sword.svg" alt="book icon">
+        <h1>Doctrinal Masters</h1>
+        <button aria-label="toggle navigation menu" id="ham-btn" class="hamburger"></button>
+    </header>
+    <nav id="navigation" class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="#" aria-current="page">Memorize</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="filter" id="filter">
+            <button id="all">Display All</button>
+            <button id="ot">Old Testament</button>
+            <button id="nt">New Testament</button>
+            <button id="bom">Book of Mormon</button>
+            <button id="dandc">Doctrine and Covenants</button>
+        </div>
+        <div class="passages" id="passages"></div>
+        <dialog id="info"></dialog>
+    </main>
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Chad Hall - Idaho</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
