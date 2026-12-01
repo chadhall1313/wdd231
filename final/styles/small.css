@@ -101,8 +101,42 @@ nav li {
 
 
 
+.hero img, .hero picture {
+    width: 100%;
+}
 
+.cta {
+    text-align: center;
+    padding: 1rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
 
+.cta h3 {
+    padding-bottom: 2rem;
+    font-size: larger;
+}
+
+.cta a {
+    text-decoration: none;
+    background-color: var(--lobster-pink);
+    color: var(--white);
+    padding: .8rem;
+    font-size: larger;
+    font-weight: 700;
+    border: 2px solid var(--cerulean);
+    border-radius: 1rem;
+    white-space: nowrap;
+}
+
+.principles {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 1rem;
+}
 
 
 
