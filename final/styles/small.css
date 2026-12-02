@@ -258,7 +258,6 @@ dialog {
     animation: fadeIn .4s ease;
 }
 
-
 dialog button {
     background: none;
     border: none;
@@ -280,6 +279,7 @@ dialog h2 {
     background-color: var(--cerulean);
     color: var(--white);
     padding: 1rem;
+    padding-right: 75px;
 }
 
 dialog h3 {

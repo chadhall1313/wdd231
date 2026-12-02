@@ -34,10 +34,6 @@
         grid-template-columns: 1fr 1fr 1fr;
     }
 
-    dialog[open] {
-        width: 400px;
-    }
-
 }
 
 @media screen and (min-width: 800px) {
