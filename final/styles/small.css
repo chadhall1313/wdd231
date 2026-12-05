@@ -31,13 +31,21 @@ header {
     grid-template-columns: 50px 1fr 50px;
 }
 
-h1 {
+header span {
     color: var(--white);
     padding-left: 3rem;
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8)
+    padding-top: 1rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    font-size: 2rem;
 }
 
-h1, h2, h3 {
+h1 {
+    position: absolute;
+    padding-left: 1rem;
+    padding-top: 0;
+}
+
+h1, h2, h3, span {
     font-weight: 700;
 }
 
@@ -239,7 +247,7 @@ dialog::backdrop {
 @keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(100px);
+        transform: translateY(25px);
     }
 
     to {
