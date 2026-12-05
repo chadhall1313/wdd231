@@ -34,6 +34,13 @@
         grid-template-columns: 1fr 1fr 1fr;
     }
 
+    .mem-head {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+    }
+    form {
+        width: 500px;
+    }
 }
 
 @media screen and (min-width: 800px) {

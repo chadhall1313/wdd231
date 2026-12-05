@@ -35,15 +35,16 @@ header span {
     color: var(--white);
     padding-left: 3rem;
     padding-top: 1rem;
+    padding-bottom: 1rem;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
     font-size: 2rem;
 }
 
 h1 {
-    position: absolute;
+    /* position: absolute; */
     padding-left: 1rem;
-    padding-top: 0;
 }
+
 
 h1, h2, h3, span {
     font-weight: 700;
@@ -70,7 +71,7 @@ h1, h2, h3, span {
 .navigation {
     max-height: 0;
     overflow: hidden;
-    transition: max-height 0.35s ease-in-out;
+    transition: max-height 0.2s ease-in-out;
     /* display: none; */
 }
 
@@ -116,7 +117,11 @@ nav li {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%, 0%);
+}
+
+.cta .none {
+    display: none;
 }
 
 .cta h3 {
@@ -162,7 +167,7 @@ nav li {
     animation: upAndDown 1s ease-in-out infinite, colorChange 2s ease-in-out infinite;
 }
 
-.mem-head {
+.mem-head h2 {
     padding: 1rem;
     text-align: center;
 }
@@ -304,6 +309,80 @@ dialog p {
 dialog a {
     padding: 1rem;
 
+}
+
+.quiz {
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    width: 300px;
+    padding: 1rem;
+}
+
+form div {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: .3rem;
+}
+
+input {
+    padding: .5rem;
+}
+
+select {
+    padding: .5rem;
+}
+
+textarea {
+    height: 100px;
+    padding: .5rem;
+    resize: none;
+}
+
+form button {
+    background-color: var(--cerulean);
+    color: var(--white);
+    padding: .8rem;
+    font-size: larger;
+    font-weight: 700;
+    border: 2px solid var(--lobster-pink);
+    border-radius: 1rem;
+    margin: .5rem;
+    cursor: pointer;
+    transition: transform .2s ease-in;
+    transform: translateY(0px);
+}
+
+form button:hover {
+    transform: translateY(-5px);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+#thanks h2 {
+    background-color: var(--cerulean);
+    color: var(--white);
+    padding: 1rem;
+    font-size: 2rem;
+}
+
+#thanks {
+    border: 3px solid var(--cerulean);
+    background-color: var(--parchment);
+    border-radius: 1rem;
+    overflow: hidden;
+    /* width: fit-content; */
+    margin: 1rem;
+}
+
+#thanks p {
+    padding: .5rem;
+    font-size: 1.5rem;
 }
 
 

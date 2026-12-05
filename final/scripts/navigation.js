@@ -1,4 +1,4 @@
-const navButton = document.querySelector("#ham-btn")
+const navButton = document.querySelector("#ham-btn");
 const navBar = document.querySelector("#navigation");
 navButton.addEventListener("click", () => {
     navButton.classList.toggle("show");
